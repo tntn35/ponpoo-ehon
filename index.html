@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+
+<html lang="ja">
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>ponpoko絵本ギャラリー</title>
+
+
+
+<style>
+
+
+
+body{
+
+font-family:sans-serif;
+
+margin:0;
+
+background:#f4f8fb;
+
+text-align:center;
+
+}
+
+
+
+header{
+
+background:#6cc48a;
+
+color:white;
+
+padding:40px;
+
+}
+
+
+
+.container{
+
+max-width:1100px;
+
+margin:auto;
+
+padding:30px;
+
+}
+
+
+
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:25px;
+
+}
+
+
+
+.book{
+
+background:white;
+
+padding:15px;
+
+border-radius:10px;
+
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+cursor:pointer;
+
+}
+
+
+
+.book img{
+
+width:100%;
+
+border-radius:8px;
+
+}
+
+
+
+.price{
+
+color:#e85a5a;
+
+font-size:20px;
+
+margin:10px;
+
+}
+
+
+
+.button{
+
+display:inline-block;
+
+padding:10px 20px;
+
+background:#ff9800;
+
+color:white;
+
+text-decoration:none;
+
+border-radius:8px;
+
+}
+
+
+
+.modal{
+
+display:none;
+
+position:fixed;
+
+top:0;
+
+left:0;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,0.6);
+
+}
+
+
+
+.modal-content{
+
+background:white;
+
+margin:10% auto;
+
+padding:30px;
+
+width:80%;
+
+max-width:500px;
+
+border-radius:10px;
+
+}
+
+
+
+.close{
+
+font-size:24px;
+
+cursor:pointer;
+
+}
+
+
+
+footer{
+
+background:#333;
+
+color:white;
+
+padding:20px;
+
+margin-top:40px;
+
+}
+
+
+
+</style>
+
+
+
+<script>
+
+
+
+function openBook(text){
+
+document.getElementById("bookText").innerHTML=text;
+
+document.getElementById("modal").style.display="block";
+
+}
+
+
+
+function closeBook(){
+
+document.getElementById("modal").style.display="none";
+
+}
+
+
+
+</script>
+
+
+
+</head>
+
+
+
+<body>
+
+
+
+<header>
+
+
+
+<h1>ponpoko絵本ギャラリー</h1>
+
+<p>PDF絵本 800円</p>
+
+
+
+</header>
+
+
+
+<div class="container">
+
+
+
+<div class="gallery">
+
+
+
+<div class="book" onclick="openBook('やさしい物語の絵本です。自然の命の大切さを描いています。')">
+
+<img src="book1.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('心がほっとする小さな物語。子どもから大人まで楽しめます。')">
+
+<img src="book2.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('自然のやさしさをテーマにした物語。')">
+
+<img src="book3.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('小さな命の旅を描いた物語。')">
+
+<img src="book4.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('夢と希望をテーマにした物語。')">
+
+<img src="book5.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('自然の中で出会う不思議な出来事。')">
+
+<img src="book6.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('心があたたかくなる物語。')">
+
+<img src="book7.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('子どもたちにやさしさを届ける絵本。')">
+
+<img src="book8.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('自然と命のつながりを描いた物語。')">
+
+<img src="book9.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+<div class="book" onclick="openBook('心に残るやさしい物語。')">
+
+<img src="book10.jpg">
+
+<div class="price">800円</div>
+
+</div>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<div id="modal" class="modal">
+
+
+
+<div class="modal-content">
+
+
+
+<span class="close" onclick="closeBook()">×</span>
+
+
+
+<p id="bookText"></p>
+
+
+
+<a class="button"
+
+href="mailto:tng3@aol.jp?subject=PDF絵本購入&body=絵本購入希望">
+
+
+
+購入する
+
+
+
+</a>
+
+
+
+</div>
+
+
+
+</div>
+
+
+
+<footer>
+
+
+
+作者：ponpoko
+
+
+
+</footer>
+
+
+
+</body>
+
+</html>
